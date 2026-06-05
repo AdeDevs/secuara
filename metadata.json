@@ -1,0 +1,6 @@
+{
+  "name": "Secuara",
+  "description": "Compliance-first cybersecurity consulting for healthcare, fintech, legal, and defense sectors in Atlanta, Lagos, and London.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
